@@ -1,0 +1,1 @@
+Pandora covers, in a raw format, all the knowledge that I process
