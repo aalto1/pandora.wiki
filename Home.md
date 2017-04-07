@@ -1,11 +1,10 @@
 Pandora covers, in a raw format, all the knowledge that I process
 
 # Sapienza Universita' di Roma
-## Digital Epidemiology
+* Digital Epidemiology
 
 # Technische Universiteit Eindhoven
-## Cryptography
-## Graphs and Algorithms
+* Cryptography
+* Graphs and Algorithms
 
 # Brown University
-## ?
